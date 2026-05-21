@@ -50,7 +50,7 @@ Designed completely in SOLIDWORKS using part modeling and assembly tools.
 
 ## 📷 Preview
 
-![Robotic Arm]()
+![Robotic Arm](ROBOTIC_ARM.png)
 
 ---
 
